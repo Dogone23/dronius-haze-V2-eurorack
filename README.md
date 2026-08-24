@@ -1,4 +1,4 @@
-# dronius-haze-V2-eurorack
+dronius-haze-V2-eurorack
 ![dronius haze v2 eurorack](https://github.com/Dogone23/dronius-haze-V2-eurorack/blob/main/dronius_haze.jpg)
 The dronius is a series of rotating magnetic field synthesizers developed by ear modular. The version released here, Haze, is the Eurorack format. It uses a motor to drive a rotating turntable, with magnets placed on the turntable. Hall sensors detect changes in the magnetic field and generate signals, which are then used to produce sound waves.
 Haze has only one turntable, but underneath it there are three Hall sensors, generating three channels of sound waves with phase differences of 120° respectively. These three channels are each sent through their own volume control and then mixed together to produce the final complex waveform output.
