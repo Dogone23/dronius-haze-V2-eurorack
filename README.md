@@ -21,3 +21,4 @@ haze的面板和转盘可使用PCB制作，转盘提供两款12磁铁位和16磁
 
 Attach the acrylic cover to the square cutout on the back side of the front panel. Pay attention to the orientation of the acrylic cover — the top and bottom edges are wider, while the left and right edges are narrower.
 将亚克力盖从面板背面粘接到方形开窗处，注意亚克力盖方向，边缘上下宽，左右窄；
+![make panel](https://github.com/Dogone23/dronius-haze-V2-eurorack/blob/main/01-make%20panel.jpg)
