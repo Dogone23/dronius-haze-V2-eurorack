@@ -1,4 +1,5 @@
 # dronius-haze-V2-eurorack
+![dronius haze v2 eurorack](https://github.com/Dogone23/dronius-haze-V2-eurorack/blob/main/dronius_haze.jpg)
 The dronius is a series of rotating magnetic field synthesizers developed by ear modular. The version released here, Haze, is the Eurorack format. It uses a motor to drive a rotating turntable, with magnets placed on the turntable. Hall sensors detect changes in the magnetic field and generate signals, which are then used to produce sound waves.
 Haze has only one turntable, but underneath it there are three Hall sensors, generating three channels of sound waves with phase differences of 120° respectively. These three channels are each sent through their own volume control and then mixed together to produce the final complex waveform output.
 Haze features a speed control that theoretically supports linear control, i.e. responding to V/OCT. However, due to the physical damping and jitter of the motor's rotation, as well as the transitions during speed changes, it cannot respond to control signals as promptly as other VCOs. This is also part of Haze's unique charm.
@@ -22,3 +23,24 @@ haze的面板和转盘可使用PCB制作，转盘提供两款12磁铁位和16磁
 Attach the acrylic cover to the square cutout on the back side of the front panel. Pay attention to the orientation of the acrylic cover — the top and bottom edges are wider, while the left and right edges are narrower.
 将亚克力盖从面板背面粘接到方形开窗处，注意亚克力盖方向，边缘上下宽，左右窄；
 ![make panel](https://github.com/Dogone23/dronius-haze-V2-eurorack/blob/main/01-make%20panel.jpg)
+Place the magnets onto the designated positions on the back of the turntable in the order N-S-N-S..., with the pole facing upward.
+将磁铁按N-S-N-S....朝上的顺序粘贴到转盘背面指定位置；
+![make plate](https://github.com/Dogone23/dronius-haze-V2-eurorack/blob/main/02-make%20plate.jpg)
+Solder all components. For jacks and potentiometers, first use the front panel to determine their positions before soldering.
+焊接完成所有元件，注意插口和电位器请先使用面板确定位置再焊接；
+![make pcb](https://github.com/Dogone23/dronius-haze-V2-eurorack/blob/main/03-make%20pcb.jpg)
+Secure the motor inside the motor mount using 2mm screws. Install the 2mm shaft bushing onto the motor shaft, leaving enough space for mounting the turntable.
+将电机固定于电机支架中，使用2MM螺丝固定电机支架，2MM轴套装在电机轴上，留出安装转盘的空间；
+![motor mount](https://github.com/Dogone23/dronius-haze-V2-eurorack/blob/main/04-motor%20mount.jpg)
+Adjust the length of the motor leads.
+调整电机导线长度；
+![motor wire](https://github.com/Dogone23/dronius-haze-V2-eurorack/blob/main/05-motor%20wire.jpg)
+Secure the motor mount to the back of the PCB using 2MM screws, and solder the wires. Note that the black wire is ground.
+使用2MM螺丝将电机支架固定到PCB背面,并焊接导线，注意黑线为地。
+![motor solder](https://github.com/Dogone23/dronius-haze-V2-eurorack/blob/main/06-motor%20solder.jpg)
+Attach the turntable to the motor shaft. A drop of glue may be applied at the shaft bushing for better fixation. Ensure that the turntable can rotate freely under the motor's drive without rubbing against other components. Keep a safe distance of 1–2 mm between the magnets and the components on the PCB.
+将转盘固定到电机轴，可在轴套处滴上胶水以实现更好的固定，注意要保证转盘能在电机带动下自由旋转，不和其他元件有摩擦，磁铁和PCB上的元件距离1-2MM为安全距离；
+![plate install](https://github.com/Dogone23/dronius-haze-V2-eurorack/blob/main/07-plate%20install.jpg)
+Mount the front panel, jack nuts, potentiometer nuts, and potentiometer knob caps.
+安装面板、插口螺母、电位器螺母、电位器旋钮帽；
+![complete](https://github.com/Dogone23/dronius-haze-V2-eurorack/blob/main/08-complete.jpg)
